@@ -1,0 +1,12 @@
+{
+  "name": "timezone-ribbon",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Beka (https://github.com/thisisbeka)",
+  "description": "Поиск общих рабочих часов в разных часовых поясах и экспорт встречи в iCalendar."
+}

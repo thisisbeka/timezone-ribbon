@@ -1,0 +1,64 @@
+* { box-sizing: border-box }
+:root { color: #20223f; font: 16px/1.5 system-ui,sans-serif; background: #f5f6fc }
+body { max-width: 1180px; margin: auto; padding: 0 28px }
+header,.heading,header strong,.intro,.controls,form,.legend,aside { display: flex; align-items: center; gap: 12px; flex-wrap: wrap }
+header,.heading,.intro { justify-content: space-between }
+header { padding: 26px 0; border-bottom: 1px solid #d9dce9 }
+header strong { font-size: 21px; letter-spacing: -.05em; gap: 8px }
+svg { fill: none; stroke-width: 2.1; stroke: #5747e0; width: 36px; transform: rotate(25deg) }
+h1,h2,p { margin: 0 }
+h1 { font-size: clamp(30px,4vw,45px); letter-spacing: -.055em }
+h2 { font-size: 21px; letter-spacing: -.035em }
+.intro { margin: 38px 0 30px }
+p,small,label,.axis,.legend,footer { color: #606483 }
+small,label,.axis,.legend,footer { font-size: 13px }
+small { display: block; margin-top: 2px; overflow-wrap: anywhere }
+input,select,button { font: 550 15px/1.4 system-ui; border: 1px solid #daddf0; background: white; color: inherit; padding: 10px; border-radius: 10px; min-width: 0; max-width: 100% }
+select,input { color: #20223f; height: 44px }
+label select,label input { margin-top: 5px; display: block }
+button { cursor: pointer }
+button:hover:enabled { background: #e8ebff; color: #3329a7 }
+button:disabled { opacity: .35; cursor: default }
+header button,#openings button[aria-pressed=true] { background: #5141da; color: white; padding-inline: 20px; border-color: transparent }
+section,aside { padding: clamp(18px,3vw,32px); border-radius: 22px; background: white; box-shadow: 0 7px 32px #20236408 }
+form select { max-width: 225px; font-size: 14px }
+.heading button { color: #5141da }
+.axis,.row { display: grid; align-items: center; grid-template-columns: 172px 168px minmax(0,1fr) 34px; gap: 14px }
+.axis { margin: 30px 0 12px }
+.row { padding: 23px 0; border-top: 1px solid #ececf6 }
+.row strong { font-size: 18px; overflow-wrap: anywhere }
+.row b { font-size: 18px; letter-spacing: -.03em; font-variant-numeric: tabular-nums }
+.remove { font-size: 21px; line-height: 1; padding: 6px; color: #606483; border-color: transparent }
+#hours,.track { display: grid; grid-template-columns: repeat(24,minmax(0,1fr)); gap: 2px }
+.track button { border: none; display: flex; padding: 0; height: 42px; border-radius: 5px; overflow: hidden }
+.track button:hover { opacity: .7 }
+.track span { flex: 1; background: #eceef7 }
+.track .work,.legend span:nth-child(2)::before { background: #84e4ca }
+.track .selected,.legend span:nth-child(3)::before { background: #5a49e7 }
+.legend { justify-content: flex-end; margin-top: 14px }
+.legend span + span::before { content:''; display: inline-block; margin-right: 6px; width: 10px; height: 10px; border-radius: 3px }
+aside { margin-top: 18px; background: #e8e7ff; gap: 25px }
+aside p { font-size: 14px }
+#openings { display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 250px }
+#openings button,#openings button[aria-pressed=true] { padding: 7px 12px }
+#notice { color:#a44030; margin-top: 14px }
+footer { text-align: center; padding: 16px 0 36px }
+@media (max-width:850px) {
+  body { padding: 0 14px }
+  header strong { font-size: 18px }
+  header button { font-size: 13px; padding: 7px 10px }
+  .intro { margin-top: 25px }
+  .axis,.row { grid-template-columns: 1fr 1fr 24px; gap: 10px }
+  .axis > span { display:none }
+  .track,#hours { grid-column: 1 / -1 }
+  .track { grid-row: 2 }
+  .remove { padding: 0 }
+  #hours { font-size: 11px }
+  .track button { border-radius: 3px; height: 32px }
+  .row b,.row strong { font-size: 15px }
+  .row { padding: 14px 0 }
+  .legend { justify-content: start }
+  form { width: 100%; gap: 6px }
+  form select { flex: 1; width: 0; max-width: unset }
+  form button { font-size: 13px }
+}
